@@ -1,0 +1,17 @@
+ASK THE DOCS - E1 EVALUATION
+=============================================
+Chunk size: 1000
+Overlap: 200
+Embedding model: sentence-transformers/all-MiniLM-L6-v2
+Total questions: 30
+
+FAISS Hit@1: 0.7000
+FAISS Hit@3: 0.9000
+FAISS Hit@5: 0.9333
+FAISS MRR: 0.7942
+Cross-Encoder Hit@1: 0.7333
+Cross-Encoder Hit@3: 0.9000
+Cross-Encoder Hit@5: 0.9000
+Cross-Encoder MRR: 0.8169
+
+Metrics measure expected source-document retrieval, not answer correctness.

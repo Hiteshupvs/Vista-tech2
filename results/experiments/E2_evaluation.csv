@@ -1,0 +1,31 @@
+question_id,question,expected_source,faiss_rank,faiss_hit_at_1,faiss_hit_at_3,faiss_hit_at_5,faiss_mrr,reranker_rank,reranker_hit_at_1,reranker_hit_at_3,reranker_hit_at_5,reranker_mrr
+1,What are dynamic containers in Kubernetes?,concepts/workloads/pods/dynamic-containers.md,1,1,1,1,1.0,1,1,1,1,1.0
+2,What are ephemeral containers and when are they useful?,concepts/workloads/pods/ephemeral-containers.md,1,1,1,1,1.0,1,1,1,1,1.0
+3,What is the purpose of init containers in a Pod?,concepts/workloads/pods/init-containers.md,1,1,1,1,1.0,1,1,1,1,1.0
+4,What is a Kubernetes Deployment?,concepts/workloads/controllers/deployment.md,18,0,0,0,0.05555555555555555,18,0,0,0,0.05555555555555555
+5,What is a ReplicaSet and how does it maintain Pods?,concepts/workloads/controllers/replicaset.md,1,1,1,1,1.0,1,1,1,1,1.0
+6,How can I run a stateless application using a Kubernetes Deployment?,tasks/run-application/run-stateless-application-deployment.md,7,0,0,0,0.14285714285714285,3,0,1,1,0.3333333333333333
+7,How does Kubernetes allocate ClusterIP addresses?,concepts/services-networking/cluster-ip-allocation.md,3,0,1,1,0.3333333333333333,3,0,1,1,0.3333333333333333
+8,How does DNS work for Kubernetes Pods and Services?,concepts/services-networking/dns-pod-service.md,1,1,1,1,1.0,1,1,1,1,1.0
+9,What is dual-stack networking in Kubernetes?,concepts/services-networking/dual-stack.md,1,1,1,1,1.0,1,1,1,1,1.0
+10,What are Kubernetes namespaces?,concepts/overview/working-with-objects/namespaces.md,1,1,1,1,1.0,1,1,1,1,1.0
+11,What are user namespaces in Kubernetes?,concepts/workloads/pods/user-namespaces.md,3,0,1,1,0.3333333333333333,1,1,1,1,1.0
+12,How can I create and manage namespaces in a Kubernetes cluster?,tasks/administer-cluster/namespaces.md,2,0,1,1,0.5,4,0,0,1,0.25
+13,What is a ConfigMap and how is it used?,concepts/configuration/configmap.md,3,0,1,1,0.3333333333333333,2,0,1,1,0.5
+14,What is a Kubernetes Secret?,concepts/configuration/secret.md,1,1,1,1,1.0,3,0,1,1,0.3333333333333333
+15,What are the good practices for managing Kubernetes Secrets?,concepts/security/secrets-good-practices.md,8,0,0,0,0.125,6,0,0,0,0.16666666666666666
+16,How can I manage Secrets using kubectl?,tasks/configmap-secret/managing-secret-using-kubectl.md,1,1,1,1,1.0,2,0,1,1,0.5
+17,"How do I configure liveness, readiness, and startup probes?",tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md,1,1,1,1,1.0,3,0,1,1,0.3333333333333333
+18,What are the different types of Kubernetes probes?,concepts/workloads/pods/probes.md,1,1,1,1,1.0,1,1,1,1,1.0
+19,What are ephemeral volumes in Kubernetes?,concepts/storage/ephemeral-volumes.md,1,1,1,1,1.0,1,1,1,1,1.0
+20,What are Persistent Volumes in Kubernetes?,concepts/storage/persistent-volumes.md,1,1,1,1,1.0,3,0,1,1,0.3333333333333333
+21,What are projected volumes in Kubernetes?,concepts/storage/projected-volumes.md,1,1,1,1,1.0,1,1,1,1,1.0
+22,What is a StatefulSet used for?,concepts/workloads/controllers/statefulset.md,1,1,1,1,1.0,1,1,1,1,1.0
+23,What is a DaemonSet in Kubernetes?,concepts/workloads/controllers/daemonset.md,1,1,1,1,1.0,1,1,1,1,1.0
+24,What is a Kubernetes Job?,concepts/workloads/controllers/job.md,6,0,0,0,0.16666666666666666,14,0,0,0,0.07142857142857142
+25,What are CronJobs and how are they used?,concepts/workloads/controllers/cron-jobs.md,1,1,1,1,1.0,1,1,1,1,1.0
+26,How do labels and selectors work in Kubernetes?,concepts/overview/working-with-objects/labels.md,1,1,1,1,1.0,1,1,1,1,1.0
+27,What is node autoscaling in Kubernetes?,concepts/cluster-administration/node-autoscaling.md,1,1,1,1,1.0,4,0,0,1,0.25
+28,How does communication between control plane nodes work?,concepts/architecture/control-plane-node-communication.md,1,1,1,1,1.0,1,1,1,1,1.0
+29,What are the recommended RBAC security practices?,concepts/security/rbac-good-practices.md,2,0,1,1,0.5,1,1,1,1,1.0
+30,What are Kubernetes service accounts?,concepts/security/service-accounts.md,1,1,1,1,1.0,1,1,1,1,1.0

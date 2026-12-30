@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "What are dynamic containers in Kubernetes?",
+    "expected_source": "concepts/workloads/pods/dynamic-containers.md"
+  },
+  {
+    "id": 2,
+    "question": "What are ephemeral containers and when are they useful?",
+    "expected_source": "concepts/workloads/pods/ephemeral-containers.md"
+  },
+  {
+    "id": 3,
+    "question": "What is the purpose of init containers in a Pod?",
+    "expected_source": "concepts/workloads/pods/init-containers.md"
+  },
+  {
+    "id": 4,
+    "question": "What is a Kubernetes Deployment?",
+    "expected_source": "concepts/workloads/controllers/deployment.md"
+  },
+  {
+    "id": 5,
+    "question": "What is a ReplicaSet and how does it maintain Pods?",
+    "expected_source": "concepts/workloads/controllers/replicaset.md"
+  },
+  {
+    "id": 6,
+    "question": "How can I run a stateless application using a Kubernetes Deployment?",
+    "expected_source": "tasks/run-application/run-stateless-application-deployment.md"
+  },
+  {
+    "id": 7,
+    "question": "How does Kubernetes allocate ClusterIP addresses?",
+    "expected_source": "concepts/services-networking/cluster-ip-allocation.md"
+  },
+  {
+    "id": 8,
+    "question": "How does DNS work for Kubernetes Pods and Services?",
+    "expected_source": "concepts/services-networking/dns-pod-service.md"
+  },
+  {
+    "id": 9,
+    "question": "What is dual-stack networking in Kubernetes?",
+    "expected_source": "concepts/services-networking/dual-stack.md"
+  },
+  {
+    "id": 10,
+    "question": "What are Kubernetes namespaces?",
+    "expected_source": "concepts/overview/working-with-objects/namespaces.md"
+  },
+  {
+    "id": 11,
+    "question": "What are user namespaces in Kubernetes?",
+    "expected_source": "concepts/workloads/pods/user-namespaces.md"
+  },
+  {
+    "id": 12,
+    "question": "How can I create and manage namespaces in a Kubernetes cluster?",
+    "expected_source": "tasks/administer-cluster/namespaces.md"
+  },
+  {
+    "id": 13,
+    "question": "What is a ConfigMap and how is it used?",
+    "expected_source": "concepts/configuration/configmap.md"
+  },
+  {
+    "id": 14,
+    "question": "What is a Kubernetes Secret?",
+    "expected_source": "concepts/configuration/secret.md"
+  },
+  {
+    "id": 15,
+    "question": "What are the good practices for managing Kubernetes Secrets?",
+    "expected_source": "concepts/security/secrets-good-practices.md"
+  },
+  {
+    "id": 16,
+    "question": "How can I manage Secrets using kubectl?",
+    "expected_source": "tasks/configmap-secret/managing-secret-using-kubectl.md"
+  },
+  {
+    "id": 17,
+    "question": "How do I configure liveness, readiness, and startup probes?",
+    "expected_source": "tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md"
+  },
+  {
+    "id": 18,
+    "question": "What are the different types of Kubernetes probes?",
+    "expected_source": "concepts/workloads/pods/probes.md"
+  },
+  {
+    "id": 19,
+    "question": "What are ephemeral volumes in Kubernetes?",
+    "expected_source": "concepts/storage/ephemeral-volumes.md"
+  },
+  {
+    "id": 20,
+    "question": "What are Persistent Volumes in Kubernetes?",
+    "expected_source": "concepts/storage/persistent-volumes.md"
+  },
+  {
+    "id": 21,
+    "question": "What are projected volumes in Kubernetes?",
+    "expected_source": "concepts/storage/projected-volumes.md"
+  },
+  {
+    "id": 22,
+    "question": "What is a StatefulSet used for?",
+    "expected_source": "concepts/workloads/controllers/statefulset.md"
+  },
+  {
+    "id": 23,
+    "question": "What is a DaemonSet in Kubernetes?",
+    "expected_source": "concepts/workloads/controllers/daemonset.md"
+  },
+  {
+    "id": 24,
+    "question": "What is a Kubernetes Job?",
+    "expected_source": "concepts/workloads/controllers/job.md"
+  },
+  {
+    "id": 25,
+    "question": "What are CronJobs and how are they used?",
+    "expected_source": "concepts/workloads/controllers/cron-jobs.md"
+  },
+  {
+    "id": 26,
+    "question": "How do labels and selectors work in Kubernetes?",
+    "expected_source": "concepts/overview/working-with-objects/labels.md"
+  },
+  {
+    "id": 27,
+    "question": "What is node autoscaling in Kubernetes?",
+    "expected_source": "concepts/cluster-administration/node-autoscaling.md"
+  },
+  {
+    "id": 28,
+    "question": "How does communication between control plane nodes work?",
+    "expected_source": "concepts/architecture/control-plane-node-communication.md"
+  },
+  {
+    "id": 29,
+    "question": "What are the recommended RBAC security practices?",
+    "expected_source": "concepts/security/rbac-good-practices.md"
+  },
+  {
+    "id": 30,
+    "question": "What are Kubernetes service accounts?",
+    "expected_source": "concepts/security/service-accounts.md"
+  }
+]

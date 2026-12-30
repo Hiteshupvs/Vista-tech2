@@ -1,0 +1,29 @@
+ASK THE DOCS - PROMPT COMPARISON REPORT
+=============================================
+Questions evaluated: 10
+Prompt A: Existing detailed prompt
+Prompt B: Basic grounded prompt
+
+PROMPT A RESULTS
+Correct: 8
+Partly: 2
+Wrong: 0
+Refused: 0
+Review Needed: 0
+
+PROMPT B RESULTS
+Correct: 2
+Partly: 8
+Wrong: 0
+Refused: 0
+Review Needed: 0
+
+WRONG ANSWER COMPARISON
+Prompt A wrong answers: 0/10
+Prompt B wrong answers: 0/10
+Change in wrong answers (B - A): 0
+Prompt A wrong-answer rate: 0.00%
+Prompt B wrong-answer rate: 0.00%
+
+Evaluation method: Automated LLM judging against the same retrieved documentation.
+Note: Results are automated estimates and have not been independently human-verified.

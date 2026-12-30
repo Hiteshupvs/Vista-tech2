@@ -1,0 +1,150 @@
+
+TOPIC: Pods
+Score: 12 | Title: Dynamic Containers | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\dynamic-containers.md
+Score: 12 | Title: Ephemeral Containers | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\ephemeral-containers.md
+Score: 12 | Title: Init Containers | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\init-containers.md
+
+TOPIC: Deployments
+Score: 7 | Title: Deployment | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\controllers\deployment.md
+Score: 7 | Title: Replicaset | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\controllers\replicaset.md
+Score: 7 | Title: Run Stateless Application Deployment | Source: data\raw\kubernetes\content\en\docs\tasks\run-application\run-stateless-application-deployment.md
+
+TOPIC: Services
+Score: 7 | Title: Cluster Ip Allocation | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\cluster-ip-allocation.md
+Score: 7 | Title: Dns Pod Service | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\dns-pod-service.md
+Score: 7 | Title: Dual Stack | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\dual-stack.md
+
+TOPIC: Namespaces
+Score: 6 | Title: Namespaces | Source: data\raw\kubernetes\content\en\docs\concepts\overview\working-with-objects\namespaces.md
+Score: 6 | Title: User Namespaces | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\user-namespaces.md
+Score: 6 | Title: Namespaces | Source: data\raw\kubernetes\content\en\docs\tasks\administer-cluster\namespaces.md
+
+TOPIC: ConfigMaps
+Score: 12 | Title: Configmap | Source: data\raw\kubernetes\content\en\docs\concepts\configuration\configmap.md
+Score: 7 | Title: Secret | Source: data\raw\kubernetes\content\en\docs\concepts\configuration\secret.md
+Score: 7 | Title: _Index | Source: data\raw\kubernetes\content\en\docs\concepts\configuration\_index.md
+
+TOPIC: Secrets
+Score: 7 | Title: Secret | Source: data\raw\kubernetes\content\en\docs\concepts\configuration\secret.md
+Score: 7 | Title: Secrets Good Practices | Source: data\raw\kubernetes\content\en\docs\concepts\security\secrets-good-practices.md
+Score: 7 | Title: Managing Secret Using Kubectl | Source: data\raw\kubernetes\content\en\docs\tasks\configmap-secret\managing-secret-using-kubectl.md
+
+TOPIC: Liveness probes
+Score: 12 | Title: Configure Liveness Readiness Startup Probes | Source: data\raw\kubernetes\content\en\docs\tasks\configure-pod-container\configure-liveness-readiness-startup-probes.md
+Score: 7 | Title: Probes | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\probes.md
+Score: 2 | Title: Dra | Source: data\raw\kubernetes\content\en\docs\concepts\cluster-administration\dra.md
+
+TOPIC: Readiness probes
+Score: 12 | Title: Configure Liveness Readiness Startup Probes | Source: data\raw\kubernetes\content\en\docs\tasks\configure-pod-container\configure-liveness-readiness-startup-probes.md
+Score: 7 | Title: Probes | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\probes.md
+Score: 6 | Title: Pod Scheduling Readiness | Source: data\raw\kubernetes\content\en\docs\concepts\scheduling-eviction\pod-scheduling-readiness.md
+
+TOPIC: Storage
+Score: 12 | Title: Ephemeral Volumes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\ephemeral-volumes.md
+Score: 12 | Title: Persistent Volumes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\persistent-volumes.md
+Score: 12 | Title: Projected Volumes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\projected-volumes.md
+
+TOPIC: Persistent volumes
+Score: 12 | Title: Persistent Volumes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\persistent-volumes.md
+Score: 7 | Title: Ephemeral Volumes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\ephemeral-volumes.md
+Score: 7 | Title: Volume Attributes Classes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\volume-attributes-classes.md
+
+TOPIC: Persistent volume claims
+Score: 13 | Title: Persistent Volumes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\persistent-volumes.md
+Score: 8 | Title: Ephemeral Volumes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\ephemeral-volumes.md
+Score: 8 | Title: Volume Attributes Classes | Source: data\raw\kubernetes\content\en\docs\concepts\storage\volume-attributes-classes.md
+
+TOPIC: StatefulSets
+Score: 6 | Title: Statefulset | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\controllers\statefulset.md
+Score: 6 | Title: Debug Statefulset | Source: data\raw\kubernetes\content\en\docs\tasks\debug\debug-application\debug-statefulset.md
+Score: 1 | Title: Self Healing | Source: data\raw\kubernetes\content\en\docs\concepts\architecture\self-healing.md
+
+TOPIC: DaemonSets
+Score: 6 | Title: Daemonset | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\controllers\daemonset.md
+Score: 1 | Title: Cgroups | Source: data\raw\kubernetes\content\en\docs\concepts\architecture\cgroups.md
+Score: 1 | Title: Nodes | Source: data\raw\kubernetes\content\en\docs\concepts\architecture\nodes.md
+
+TOPIC: Jobs
+Score: 7 | Title: Cron Jobs | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\controllers\cron-jobs.md
+Score: 7 | Title: Job | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\controllers\job.md
+Score: 7 | Title: Automated Tasks With Cron Jobs | Source: data\raw\kubernetes\content\en\docs\tasks\job\automated-tasks-with-cron-jobs.md
+
+TOPIC: CronJobs
+Score: 6 | Title: Kube Scheduler | Source: data\raw\kubernetes\content\en\docs\concepts\scheduling-eviction\kube-scheduler.md
+Score: 6 | Title: Running Multiple Schedulers | Source: data\raw\kubernetes\content\en\docs\concepts\scheduling-eviction\running-multiple-schedulers.md
+Score: 6 | Title: Scheduler Perf Tuning | Source: data\raw\kubernetes\content\en\docs\concepts\scheduling-eviction\scheduler-perf-tuning.md
+
+TOPIC: Labels and selectors
+Score: 7 | Title: Field Selectors | Source: data\raw\kubernetes\content\en\docs\concepts\overview\working-with-objects\field-selectors.md
+Score: 7 | Title: Labels | Source: data\raw\kubernetes\content\en\docs\concepts\overview\working-with-objects\labels.md
+Score: 7 | Title: Enforce Standards Namespace Labels | Source: data\raw\kubernetes\content\en\docs\tasks\configure-pod-container\enforce-standards-namespace-labels.md
+
+TOPIC: Nodes
+Score: 7 | Title: Node Autoscaling | Source: data\raw\kubernetes\content\en\docs\concepts\cluster-administration\node-autoscaling.md
+Score: 7 | Title: Adding Linux Nodes | Source: data\raw\kubernetes\content\en\docs\tasks\administer-cluster\kubeadm\adding-linux-nodes.md
+Score: 7 | Title: Adding Windows Nodes | Source: data\raw\kubernetes\content\en\docs\tasks\administer-cluster\kubeadm\adding-windows-nodes.md
+
+TOPIC: Cluster architecture
+Score: 7 | Title: Control Plane Node Communication | Source: data\raw\kubernetes\content\en\docs\concepts\architecture\control-plane-node-communication.md
+Score: 7 | Title: Controller | Source: data\raw\kubernetes\content\en\docs\concepts\architecture\controller.md
+Score: 7 | Title: Garbage Collection | Source: data\raw\kubernetes\content\en\docs\concepts\architecture\garbage-collection.md
+
+TOPIC: RBAC
+Score: 8 | Title: Rbac Good Practices | Source: data\raw\kubernetes\content\en\docs\concepts\security\rbac-good-practices.md
+Score: 3 | Title: Cloud Controller | Source: data\raw\kubernetes\content\en\docs\concepts\architecture\cloud-controller.md
+Score: 3 | Title: System Metrics | Source: data\raw\kubernetes\content\en\docs\concepts\cluster-administration\system-metrics.md
+
+TOPIC: Service accounts
+Score: 7 | Title: Service Accounts | Source: data\raw\kubernetes\content\en\docs\concepts\security\service-accounts.md
+Score: 7 | Title: Configure Service Account | Source: data\raw\kubernetes\content\en\docs\tasks\configure-pod-container\configure-service-account.md
+Score: 2 | Title: Cloud Controller | Source: data\raw\kubernetes\content\en\docs\concepts\architecture\cloud-controller.md
+
+TOPIC: Network policies
+Score: 12 | Title: Service Traffic Policy | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\service-traffic-policy.md
+Score: 12 | Title: Declare Network Policy | Source: data\raw\kubernetes\content\en\docs\tasks\administer-cluster\declare-network-policy.md
+Score: 12 | Title: Antrea Network Policy | Source: data\raw\kubernetes\content\en\docs\tasks\administer-cluster\network-policy-provider\antrea-network-policy.md
+
+TOPIC: Resource limits
+Score: 18 | Title: Effective Pod Requests Limits | Source: data\raw\kubernetes\content\en\docs\concepts\resource-management\effective-pod-requests-limits.md
+Score: 8 | Title: Manage Resources Containers | Source: data\raw\kubernetes\content\en\docs\concepts\configuration\manage-resources-containers.md
+Score: 8 | Title: Limit Range | Source: data\raw\kubernetes\content\en\docs\concepts\policy\limit-range.md
+
+TOPIC: Horizontal autoscaling
+Score: 12 | Title: Horizontal Pod Autoscale | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\autoscaling\horizontal-pod-autoscale.md
+Score: 12 | Title: Dns Horizontal Autoscaling | Source: data\raw\kubernetes\content\en\docs\tasks\administer-cluster\dns-horizontal-autoscaling.md
+Score: 7 | Title: Node Autoscaling | Source: data\raw\kubernetes\content\en\docs\concepts\cluster-administration\node-autoscaling.md
+
+TOPIC: Rolling updates
+Score: 12 | Title: Update Deployment Rolling | Source: data\raw\kubernetes\content\en\docs\tasks\run-application\update-deployment-rolling.md
+Score: 7 | Title: Controlling Access | Source: data\raw\kubernetes\content\en\docs\concepts\security\controlling-access.md
+Score: 7 | Title: Update Daemon Set | Source: data\raw\kubernetes\content\en\docs\tasks\manage-daemon\update-daemon-set.md
+
+TOPIC: Troubleshooting
+Score: 7 | Title: _Index | Source: data\raw\kubernetes\content\en\docs\tasks\debug\_index.md
+Score: 7 | Title: Debug Pods | Source: data\raw\kubernetes\content\en\docs\tasks\debug\debug-application\debug-pods.md
+Score: 7 | Title: Debug Running Pod | Source: data\raw\kubernetes\content\en\docs\tasks\debug\debug-application\debug-running-pod.md
+
+TOPIC: kubectl commands
+Score: 7 | Title: Kubectl | Source: data\raw\kubernetes\content\en\docs\concepts\overview\kubectl.md
+Score: 7 | Title: Managing Secret Using Kubectl | Source: data\raw\kubernetes\content\en\docs\tasks\configmap-secret\managing-secret-using-kubectl.md
+Score: 7 | Title: Kubectl Node Debug | Source: data\raw\kubernetes\content\en\docs\tasks\debug\debug-cluster\kubectl-node-debug.md
+
+TOPIC: Ingress
+Score: 6 | Title: Ingress Controllers | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\ingress-controllers.md
+Score: 6 | Title: Ingress | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\ingress.md
+Score: 1 | Title: Secret | Source: data\raw\kubernetes\content\en\docs\concepts\configuration\secret.md
+
+TOPIC: DNS
+Score: 12 | Title: Dns Pod Service | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\dns-pod-service.md
+Score: 7 | Title: Cluster Ip Allocation | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\cluster-ip-allocation.md
+Score: 7 | Title: Endpoint Slices | Source: data\raw\kubernetes\content\en\docs\concepts\services-networking\endpoint-slices.md
+
+TOPIC: Init containers
+Score: 12 | Title: Init Containers | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\init-containers.md
+Score: 12 | Title: Configure Pod Initialization | Source: data\raw\kubernetes\content\en\docs\tasks\configure-pod-container\configure-pod-initialization.md
+Score: 12 | Title: Debug Init Containers | Source: data\raw\kubernetes\content\en\docs\tasks\debug\debug-application\debug-init-containers.md
+
+TOPIC: Sidecar containers
+Score: 12 | Title: Sidecar Containers | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\sidecar-containers.md
+Score: 7 | Title: Manage Resources Containers | Source: data\raw\kubernetes\content\en\docs\concepts\configuration\manage-resources-containers.md
+Score: 7 | Title: Dynamic Containers | Source: data\raw\kubernetes\content\en\docs\concepts\workloads\pods\dynamic-containers.md

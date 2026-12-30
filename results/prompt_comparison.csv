@@ -1,0 +1,128 @@
+question_id,question,expected_source,retrieved_documents,prompt_a_answer,prompt_a_rating,prompt_b_answer,prompt_b_rating
+1,What are dynamic containers in Kubernetes?,concepts/workloads/pods/dynamic-containers.md,Dynamic Containers; _Index; Volumes; _Index,"Dynamic containers in Kubernetes allow you to add app containers to a running Pod, and remove them, without recreating the Pod. This lets you run work quickly in a Pod that is already scheduled and initialized, or to let a framework start and stop its own tasks inside a Pod. [Source 1]",Correct,"Dynamic containers in Kubernetes are a feature that allows you to add or remove application containers from a running Pod without recreating the Pod. This means that you can run work quickly in a Pod that is already scheduled and initialized, or let a framework start and stop its own tasks inside a Pod.
+
+According to the documentation, dynamic containers are useful for Pods that are ready for work, where you can create Pods ahead of time and add a container when a request arrives, allowing the container to start without waiting for scheduling or Pod setup.",Partly
+4,What is a Kubernetes Deployment?,concepts/workloads/controllers/deployment.md,Management; _Index; Declare Network Policy; _Index,"A Kubernetes Deployment is a managed replica set of Pods, which are the basic execution units in Kubernetes. It is a way to manage the rollout of new versions of an application, ensuring that the desired number of replicas are running at any given time.",Correct,"A Kubernetes Deployment is a way to manage the rollout of new versions of an application. It is a resource that represents a set of replicas (i.e., multiple instances) of a pod, and is used to manage the lifecycle of those replicas.
+
+According to [Source 1], a Deployment is a way to organize and manage the rollout of new versions of an application, and is used to scale and maintain applications in a Kubernetes cluster.
+
+In a Deployment, you can specify the desired number of replicas, and Kubernetes will automatically manage the rollout of new versions of the application. You can also specify the image and other configuration for the replicas.
+
+For example, you can create a Deployment like this:
+```yml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: nginx
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+      - name: nginx
+        image: nginx
+```
+This Deployment creates three replicas of the nginx container, and Kubernetes will manage the rollout of new versions of the application.
+
+It's worth noting that Deployments are just one way to manage the rollout of new versions of an application in Kubernetes. Other options include ReplicaSets, StatefulSets, and CronJobs.",Partly
+7,How does Kubernetes allocate ClusterIP addresses?,concepts/services-networking/cluster-ip-allocation.md,Cluster Ip Allocation; Networking; Dual Stack; Reconfigure Default Service Ip Ranges,"Kubernetes allocates ClusterIP addresses dynamically or statically. 
+
+1.  Dynamically: The cluster's control plane automatically picks a free IP address from within the configured IP range for `type: ClusterIP` Services.
+2.  Statically: You specify an IP address of your choice, from within the configured IP range for Services.
+
+Across your whole cluster, every Service `ClusterIP` must be unique.",Correct,"Kubernetes allocates ClusterIP addresses dynamically or statically. 
+
+_dynamically_: The cluster's control plane automatically picks a free IP address from within the configured IP range for `type: ClusterIP` Services.
+
+_statically_: You specify an IP address of your choice, from within the configured IP range for Services.
+
+Across your whole cluster, every Service `ClusterIP` must be unique. Trying to create a Service with a specific `ClusterIP` that has already been allocated will return an error.",Partly
+11,What are user namespaces in Kubernetes?,concepts/workloads/pods/user-namespaces.md,User Namespaces; Kubelet In Userns; Namespaces; Service Accounts,"A user namespace in Kubernetes is a Linux-only feature that isolates the user running inside a container from the one in the host. This isolation allows a process running as root in a container to run as a different (non-root) user in the host, providing full privileges for operations inside the user namespace but unprivileged operations outside the namespace.",Correct,"[Source 1]
+User namespaces in Kubernetes isolate the user running inside a container from the one in the host. A process running as root in a container can run as a different (non-root) user in the host, having full privileges for operations inside the user namespace but being unprivileged for operations outside the namespace.
+
+This feature is used to reduce the damage a compromised container can do to the host or other pods in the same node. It is also expected to mitigate some future vulnerabilities.
+
+[Source 2]
+A user namespace can be created manually by calling `unshare(2)` with `CLONE_NEWUSER`. This is necessary when running Kubernetes in a user-namespaced container such as Rootless Docker/Podman or LXC/LXD.",Partly
+14,What is a Kubernetes Secret?,concepts/configuration/secret.md,Secret; Secret; Secrets Good Practices; Secret,"A Kubernetes Secret is an object that contains a small amount of sensitive data, such as a password, a token, or a key. [Source 1] Using a Secret means that you don't need to include confidential data in your application code.",Correct,"A Kubernetes Secret is an object that contains sensitive data, such as passwords, tokens, or keys, to protect confidential information from being exposed in application code. [Source 1]
+
+Secrets are similar to ConfigMaps but are specifically intended to hold confidential data. They are stored unencrypted in the API server's underlying data store (etcd) by default, and anyone with API access can retrieve or modify a Secret. [Source 2]
+
+It's recommended to restrict access to Secrets to specific containers in a Pod, and to protect Secret data after reading it from an environment variable or volume. Sharing Secret manifests or checking them in to a source repository is also not recommended. [Source 3, Source 4]",Partly
+17,"How do I configure liveness, readiness, and startup probes?",tasks/configure-pod-container/configure-liveness-readiness-startup-probes.md,Configure Liveness Readiness Startup Probes; Probes; Probes; Pod Lifecycle,"To configure liveness, readiness, and startup probes, you can follow these steps:
+
+1. Define a liveness command: You can specify a command to check the health of your container. For example, you can use `cat /tmp/healthy` to check if the container is healthy.
+2. Configure liveness probes: You can configure liveness probes to run at a specified interval. The `periodSeconds` field specifies the interval, and the `initialDelaySeconds` field specifies the delay before the first probe.
+3. Define a readiness command: You can specify a command to check if your container is ready to accept traffic. For example, you can use `http://localhost:8080/health` to check if the container is ready.
+4. Configure readiness probes: You can configure readiness probes to run at a specified interval. The `periodSeconds` field specifies the interval, and the `initialDelaySeconds` field specifies the delay before the first probe.
+5. Define a startup command: You can specify a command to check if your container is ready to start. For example, you can use `cat /tmp/healthy` to check if the container is ready.
+6. Configure startup probes: You can configure startup probes to run at a specified interval. The `periodSeconds` field specifies the interval, and the `initialDelaySeconds` field specifies the delay before the first probe.
+
+For example, you can configure liveness, readiness, and startup probes in a Pod as follows:
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+spec:
+  containers:
+  - name: my-container
+    image: registry.k8s.io/busybox:1.27.2
+    livenessProbe:
+      periodSeconds: 5
+      initialDelaySeconds: 5
+      exec:
+        command: [""/bin/sh"", ""-c"", ""cat /tmp/healthy""]
+    readinessProbe:",Partly,"To configure liveness, readiness, and startup probes, you can follow these steps:
+
+1. Define a liveness command: In the Pod configuration file, specify the `periodSeconds` field to define how often the kubelet should perform a liveness probe (e.g., every 5 seconds). The `initialDelaySeconds` field tells the kubelet to wait 5 seconds before performing the first probe. The command to execute in the target container is specified in the `command` field (e.g., `cat /tmp/healthy`).
+2. Define a readiness probe: In the Pod configuration file, specify the `readinessProbe` field to define the readiness probe. The `initialDelaySeconds` field tells the kubelet to wait 5 seconds before performing the first probe. The `periodSeconds` field specifies how often the kubelet should perform the probe (e.g., every 5 seconds). The command to execute in the target container is specified in the `command` field (e.g., `cat /tmp/healthy`).
+3. Define a startup probe: In the Pod configuration file, specify the `startupProbe` field to define the startup probe. The `initialDelaySeconds` field tells the kubelet to wait 5 seconds before performing the first probe. The `periodSeconds` field specifies how often the kubelet should perform the probe (e.g., every 5 seconds). The command to execute in the target container is specified in the `command` field (e.g., `cat /tmp/healthy`).
+
+Example configuration:
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+spec:
+  containers:
+  - name: my-container
+    image: registry.k8s.io/busybox:1.27.2
+    livenessProbe:
+      periodSeconds: 5
+      initialDelaySeconds: 5
+      command: [""/bin/sh"", ""-c"", """,Correct
+20,What are Persistent Volumes in Kubernetes?,concepts/storage/persistent-volumes.md,Persistent Volumes; Volumes; Volume Populators And Data Sources; Storage Classes,"A Persistent Volume (PV) in Kubernetes is a resource in the cluster that has been provisioned by an administrator or dynamically provisioned using a StorageClass. It is a piece of storage that has a lifecycle independent of any individual Pod that uses the PV. PVs are volume plugins like Volumes, but have a lifecycle independent of any individual Pod that uses the PV.",Correct,"[Source 1]
+Document: Persistent Volumes
+
+A PersistentVolume (PV) is a piece of storage in the cluster that has been provisioned by an administrator or dynamically provisioned using Storage Classes. It is a resource in the cluster just like a node is a cluster resource. PVs are volume plugins like Volumes, but have a lifecycle independent of any individual Pod that uses the PV.",Partly
+24,What is a Kubernetes Job?,concepts/workloads/controllers/job.md,_Index; _Index; _Index; _Index,"A Kubernetes Job is a type of [Job](/docs/concepts/workloads/controllers/job/) that represents a one-off task, where a pod runs to completion and then stops.",Correct,"According to the documentation, a Kubernetes Job is a type of [Job](/docs/concepts/workloads/controllers/job/) that represents a one-off task. It is a type of controller that runs a single task to completion and then stops. [Source 1]
+
+In other words, a Job is a task that runs to completion and then stops, whereas a CronJob repeats according to a schedule. [Source 2]",Partly
+27,What is node autoscaling in Kubernetes?,concepts/cluster-administration/node-autoscaling.md,Node Autoscaling; Node Autoscaling; Node Autoscaling; Pod Priority Preemption,"Node autoscaling in Kubernetes refers to the functionality that automatically adjusts the number of nodes in a cluster based on the current workload and resource utilization.
+
+Autoscalers in Kubernetes use various algorithms to predict the optimal number of nodes required to run a given workload. This prediction is based on factors such as the number of Pods, CPU utilization, and memory usage.
+
+There are different types of node autoscalers, including workload autoscalers and cluster autoscalers. Workload autoscalers, such as the Cluster Proportional Autoscaler and the Cluster Proportional Vertical Autoscaler, scale the number of nodes based on the number of Pods in the cluster. Cluster autoscalers, such as the Cluster Autoscaler, scale the number of nodes based on the overall resource utilization of the cluster.
+
+Autoscalers in Kubernetes need to interact with cloud provider APIs to provision and consolidate nodes. This means that they need to be explicitly integrated with each supported cloud provider.
+
+For example, the Cluster Autoscaler integrates with cloud provider APIs to provision and consolidate nodes, while the Cluster Proportional Autoscaler scales the number of nodes based on the number of Pods in the cluster.",Partly,"[Source 1] According to the Kubernetes documentation, Node Autoscaling is a component that provides functionality related to scaling nodes in a cluster. It allows you to predict available node resources and scale your workload accordingly.
+
+In other words, Node Autoscaling is a mechanism that helps you manage the number of nodes in your cluster based on the workload running on them. This can help improve resource utilization, reduce costs, and increase scalability.
+
+There are different types of Node Autoscaling, including:
+
+* Descheduler: a component that provides Node consolidation functionality based on custom policies.
+* Workload autoscalers based on cluster size: these provide horizontal and vertical workload autoscaling based on the number of nodes in the cluster.
+
+Note that Node Autoscaling is not the same as Pod Autoscaling, which is a separate mechanism for scaling individual pods within a node.",Correct
+30,What are Kubernetes service accounts?,concepts/security/service-accounts.md,Service Accounts; Configure Service Account; Service Accounts; Configure Gmsa,"A service account is a type of non-human account in Kubernetes that provides a distinct identity in a Kubernetes cluster. Application Pods, system components, and entities inside and outside the cluster can use a specific ServiceAccount's credentials to identify as that ServiceAccount. This identity is useful in various situations, including authenticating to the API server or implementing identity-based security policies.",Correct,"[Source 1]
+According to the Kubernetes documentation, a service account is a type of non-human account that provides a distinct identity in a Kubernetes cluster. It is used to authenticate to the API server or implement identity-based security policies. Service accounts exist as ServiceAccount objects in the API server and are bound to a Kubernetes namespace.",Partly

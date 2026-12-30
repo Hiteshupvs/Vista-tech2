@@ -1,0 +1,6 @@
+timestamp,question,max_faiss_score,threshold,status
+2026-12-27T15:26:21.729709+05:30,What is the best laptop for gaming?,0.24202540516853333,0.35,Rejected
+2026-12-28T16:12:23.272133+05:30,bye,0.3174985647201538,0.35,Rejected
+2026-12-28T16:39:12.065842+05:30,What is the best laptop for gaming?,0.24202540516853333,0.35,Rejected
+2026-12-28T17:08:04.864477+05:30,exiy,0.3366686701774597,0.35,Rejected
+2026-12-29T15:46:28.926797+05:30,What is the best laptop for gaming?,0.24202540516853333,0.35,Rejected

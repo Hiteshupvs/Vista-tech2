@@ -1,0 +1,34 @@
+ASK THE DOCS - CHUNKING COMPARISON
+=======================================================
+
+Embedding model: sentence-transformers/all-MiniLM-L6-v2
+Evaluation questions: 30
+
+
+E1
+------------------------------
+Chunk size: 1000
+Overlap: 200
+FAISS Hit@1: 0.7000
+FAISS Hit@3: 0.9000
+FAISS Hit@5: 0.9333
+FAISS MRR: 0.7942
+Cross-Encoder Hit@1: 0.7333
+Cross-Encoder Hit@3: 0.9000
+Cross-Encoder Hit@5: 0.9000
+Cross-Encoder MRR: 0.8169
+
+E2
+------------------------------
+Chunk size: 500
+Overlap: 100
+FAISS Hit@1: 0.7000
+FAISS Hit@3: 0.8667
+FAISS Hit@5: 0.8667
+FAISS MRR: 0.7830
+Cross-Encoder Hit@1: 0.6000
+Cross-Encoder Hit@3: 0.8333
+Cross-Encoder Hit@5: 0.9000
+Cross-Encoder MRR: 0.7153
+
+Note: These results evaluate expected source-document retrieval, not answer correctness.

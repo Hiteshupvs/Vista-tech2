@@ -1,0 +1,20 @@
+ASK THE DOCS - RETRIEVAL EVALUATION REPORT
+==================================================
+
+Total evaluation questions: 30
+
+FAISS RETRIEVAL RESULTS
+------------------------------
+Hit@1: 0.5667
+Hit@3: 0.8667
+Hit@5: 0.9000
+MRR: 0.7235
+
+CROSS-ENCODER RERANKING RESULTS
+------------------------------
+Hit@1: 0.7333
+Hit@3: 0.8667
+Hit@5: 0.9667
+MRR: 0.8075
+
+Note: Metrics measure expected source-document retrieval, not answer correctness.
